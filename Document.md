@@ -3,7 +3,7 @@
 #General system model
 * gem `rails-erd`
  - Run `bundle exec rake generate_erd` to regenerate (must have graphvis).
-![ERD Model](https://raw.githubusercontent.com/theanh/46e6e8d89d8d9c7fcd04bf0ca78b5b1d/master/erd.png)
+![ERD Model](https://raw.githubusercontent.com/theanh/46e6e8d89d8d9c7fcd04bf0ca78b5b1d/master/doc_image/erd.png)
 * Tables
  - `survey_surveys`, `survey_questions`, `survey_options`, `survey_attempts`, `survey_answers` were created by gem `survey`.
  - `user` is participant who responds to surveys.
@@ -19,7 +19,7 @@ An attempt has series of answers for each question of a survey.
 * After finishing a survey, the system will show a result using a pie chart of the answers of the survey.
 
 #General data flow
-![General data flow](https://raw.githubusercontent.com/theanh/46e6e8d89d8d9c7fcd04bf0ca78b5b1d/master/data-flow.jpg)
+![General data flow](https://raw.githubusercontent.com/theanh/46e6e8d89d8d9c7fcd04bf0ca78b5b1d/master/doc_image/data-flow.jpg)
 * (link image: http://tech.blog.framgia.com/vn/?p=6647)
 
 #Design Structures and Coding standards
@@ -38,3 +38,4 @@ An attempt has series of answers for each question of a survey.
 #Validation
 * Submission in form validated by common directive `valid-submit` that auto watches that event whether is valid or not.
 * Custom validation watches each block of elements whether is valid or not.
+![Custom validation](https://raw.githubusercontent.com/theanh/46e6e8d89d8d9c7fcd04bf0ca78b5b1d/master/doc_image/block_validate.png)

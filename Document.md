@@ -34,3 +34,7 @@ A attempt has series of answers for each question of a survey.
         - Use capital letter at the beginning of each separate words.
   2. Ruby
     + Currently I don't set common coding style for ruby. But next version, I would like to set ruby coding style according to these rules: https://github.com/styleguide/ruby
+
+#Validation
+* Common submit validating by Directive `valid-submit` auto watch submit form event valid or not.
+* Custom validating watch block element valid or not.

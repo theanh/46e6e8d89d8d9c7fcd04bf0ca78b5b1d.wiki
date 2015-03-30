@@ -15,23 +15,23 @@
 * User is a participant.
 * Each time user attempts a survey, the system will register one `attempt` that has participant's type as 'User'.
 An attempt has series of answers for each question of a survey.
-* At a top of each survey, user must register `name` and `email`, the system will create new `user` if `email` does not exist!
+* At a top of each survey, user must register `name` and `email`, the system will create a new `user` if `email` does not exist!
 * After finishing a survey, the system will show a result using a pie chart of the answers of the survey.
 
 #General data flow
 ![General data flow](https://raw.githubusercontent.com/theanh/46e6e8d89d8d9c7fcd04bf0ca78b5b1d/master/data-flow.jpg)
 * (link image: http://tech.blog.framgia.com/vn/?p=6647)
 
-#Design structure and Coding standards
+#Designing structures and Coding standards
   1. Javascript
     + Variables
         - Global variables: begin with “$”
         - Class variables: begin with “_”
-        - Local variables: do not use capital letters, only text, use “_” between separate words.
+        - Local variables: do not use capital letters, only text, use “_” between words.
     + Function
-        - Except the first word in lower case, use capital letters at the beginning of next separate words.
+        - Except the first word in lower case, use capital letters at the beginning of next words.
     + Class
-        - Use capital letters at the beginning of each separate words.
+        - Use capital letters at the beginning of each word.
   2. Ruby
     + Currently I do not set common coding style for ruby. But in next version, I would like to set ruby coding style according to these rules: https://github.com/styleguide/ruby
 

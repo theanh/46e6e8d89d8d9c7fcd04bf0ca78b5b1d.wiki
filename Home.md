@@ -4,7 +4,7 @@ Run `bundle exec rake generate_erd` to regenerate (must have graphvis).
 ![ERD Model](https://raw.githubusercontent.com/theanh/46e6e8d89d8d9c7fcd04bf0ca78b5b1d/master/erd.png)
 
 #Design structure and Coding standards
-1. Javascript
+  1. Javascript
     + Variables
         - Global variables: begin with “$”
         - Class variables: begin with “_”
@@ -13,3 +13,5 @@ Run `bundle exec rake generate_erd` to regenerate (must have graphvis).
         - Use capital letter at the beginning of each separate words beside the first one is in lower case.
 Class
         - Use capital letter at the beginning of each separate words.
+  2. Ruby
+    + Currently I don't set common coding style for ruby. But next version, I would like to set ruby coding style according to these rule: https://github.com/styleguide/ruby

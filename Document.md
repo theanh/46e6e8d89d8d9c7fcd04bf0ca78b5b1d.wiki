@@ -22,7 +22,7 @@ An attempt has series of answers for each question of a survey.
 ![General data flow](https://raw.githubusercontent.com/theanh/46e6e8d89d8d9c7fcd04bf0ca78b5b1d/master/data-flow.jpg)
 * (link image: http://tech.blog.framgia.com/vn/?p=6647)
 
-#Designing structures and Coding standards
+#Design Structures and Coding standards
   1. Javascript
     + Variables
         - Global variables: begin with “$”

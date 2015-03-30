@@ -4,11 +4,16 @@
 * Run `bundle exec rake generate_erd` to regenerate (must have graphvis).
 ![ERD Model](https://raw.githubusercontent.com/theanh/46e6e8d89d8d9c7fcd04bf0ca78b5b1d/master/erd.png)
 * Tables `survey_surveys`, `survey_questions`, `survey_options`, `survey_attempts`, `survey_answers` were created by `gem survey`
+
+#General system logic
 * User is a participant.
 * Each time user attempt a survey, system register one attempt that has participant type is 'User'.
 A attempt has series of answers for each question of a survey.
 * At a top of each survey, user must register `name` and `email`, system will create new user if `email` was not exist!
 * After finish a survey, system will show a result using a pie chart of the answers of the survey.
+
+#General data flow
+
 
 #Design structure and Coding standards
   1. Javascript

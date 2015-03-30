@@ -4,7 +4,9 @@
 * gem `rails-erd`
  - Run `bundle exec rake generate_erd` to regenerate (must have graphvis).
 ![ERD Model](https://raw.githubusercontent.com/theanh/46e6e8d89d8d9c7fcd04bf0ca78b5b1d/master/erd.png)
-* Tables `survey_surveys`, `survey_questions`, `survey_options`, `survey_attempts`, `survey_answers` were created by gem `survey`
+* Tables
+ - `survey_surveys`, `survey_questions`, `survey_options`, `survey_attempts`, `survey_answers` were created by gem `survey`.
+ - `user` is participants who respond to surveys.
 * Why do I use this gem?
  - "If you are using Rails Admin or Active Admin, you can generate base CRUD screens for Survey" `- Runtime Revolution`
  - or "If you want a simple way to get started you can use the plain option which is a simple Rails scaffold to generate the controller and views related with survey logic" `- Runtime Revolution`

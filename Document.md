@@ -1,7 +1,8 @@
 #Welcome to the App Survey wiki!
 
 #General system model
-* Run `bundle exec rake generate_erd` to regenerate (must have graphvis).
+* gem `rails-erd`
+* * Run `bundle exec rake generate_erd` to regenerate (must have graphvis).
 ![ERD Model](https://raw.githubusercontent.com/theanh/46e6e8d89d8d9c7fcd04bf0ca78b5b1d/master/erd.png)
 * Tables `survey_surveys`, `survey_questions`, `survey_options`, `survey_attempts`, `survey_answers` were created by `gem survey`
 

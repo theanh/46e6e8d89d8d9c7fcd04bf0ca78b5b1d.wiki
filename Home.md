@@ -1,7 +1,7 @@
 Welcome to the app_survey wiki!
 # General system model
 Run `bundle exec rake generate_erd` to regenerate (must have graphvis).
-![](/erd.png)
+![](./erd.png)
 
 #Design structure and Coding standards
 1. Javascript

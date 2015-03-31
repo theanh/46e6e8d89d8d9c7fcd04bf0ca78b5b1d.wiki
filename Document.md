@@ -34,6 +34,15 @@ An attempt has series of answers for each question of a survey.
         - Use capital letters at the beginning of each word.
   2. Ruby
     + Currently I do not set common coding style for ruby. But in next version, I would like to set ruby coding style according to these rules: https://github.com/styleguide/ruby
+  3. API Return value
+    + Success `status` is `1`
+    + Error `status`
+      - `100` missing parameter
+      - `101` invalid parameter
+      - `102` no log in
+      - `103` required operator permission
+      - `104` object not found
+      - `105` task finished unexpectedly
 
 #Validation
 * Submission in form validated by common directive `valid-submit` that auto watches that event whether is valid or not.
